@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-02",
   "account": "@vosgespneus",
   "goals": [
     "demandes clients locales",
@@ -30,6 +30,16 @@
       "published_at": "2026-09-28T21:33:34+02:00",
       "views_checked_2026_09_29": 0,
       "views_checked_2026_09_30": 0
+    },
+    {
+      "topic": "Publicité locale multicanal — Thaon-les-Vosges, Golbey, Chavelot",
+      "url": "https://www.tiktok.com/@vosgespneus/video/7714385346686962983",
+      "published_at": "2026-12-01T18:00:00+01:00",
+      "status": "publication vérifiée dans Metricool",
+      "views_checked_2026_12_02": 203,
+      "likes_checked_2026_12_02": 2,
+      "comments_checked_2026_12_02": 0,
+      "note": "Vidéo verticale réelle de 35 s; aucun contact, devis ou vente attribué."
     }
   ],
   "queue": [
@@ -365,6 +375,28 @@
         "20–25 s : écran final — texte « Une photo prépare le contrôle, elle ne remplace pas l’examen »"
       ],
       "publication_gate": "Ne pas publier tant que le droit d’usage des photos et l’absence de doublon public récent ne sont pas confirmés."
+    },
+    {
+      "id": "gaston_plainte_animation_20261202",
+      "topic": "Gaston porte plainte pour usure — fiction animée",
+      "format": "vidéo verticale animée 31,96 s",
+      "source_media": "Gaston-V2-Validation.mp4",
+      "source_library_id": "libfile_8e225f1fac848191a7c73847c8d828af",
+      "hook": "Quand ton pneu décide de porter plainte…",
+      "caption": "🎬 Fiction animée — Gaston, notre pneu mascotte, porte plainte pour usure. Derrière l’humour, un réflexe utile : faites contrôler l’état de vos pneus avant de rouler. Pour une demande de pneus ou un rendez-vous à Thaon-les-Vosges, contactez VOSGES PNEUS. #VosgesPneus #ThaonLesVosges #Pneus #Animation",
+      "verified_facts": [
+        "fichier vidéo vertical 720 × 1280 présent dans la Library",
+        "durée mesurée : 31,96 secondes",
+        "contenu visuellement animé et fictif dans un commissariat",
+        "aucune intervention réelle, aucun stock, prix, promotion ou obligation légale affirmés"
+      ],
+      "status": "brouillon prêt — ne pas publier sans validation éditoriale du ton et étiquetage IA/animation",
+      "duplicate_check": "aucune vidéo publique connue ne reprend ce scénario; vérifier à nouveau avant toute diffusion",
+      "platform_variants": {
+        "instagram": "Reel 31,96 s; même mention « Fiction animée »; appel à contacter l’atelier.",
+        "tiktok": "Vidéo 31,96 s; étiquette contenu généré/animé à appliquer; son commercial autorisé uniquement.",
+        "youtube": "Short 31,96 s; titre proposé : « Quand ton pneu porte plainte pour usure | VOSGES PNEUS »."
+      }
     }
   ],
   "distribution_blocker": {
