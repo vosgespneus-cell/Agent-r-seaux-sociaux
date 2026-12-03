@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "account": "@vosgespneus",
   "goals": [
     "demandes clients locales",
@@ -39,7 +39,11 @@
       "views_checked_2026_12_02": 203,
       "likes_checked_2026_12_02": 2,
       "comments_checked_2026_12_02": 0,
-      "note": "Vidéo verticale réelle de 35 s; aucun contact, devis ou vente attribué."
+      "note": "Vidéo verticale réelle de 35 s; métriques inchangées au 3 décembre; aucun contact, devis ou vente attribué.",
+      "views_checked_2026_12_03": 203,
+      "likes_checked_2026_12_03": 2,
+      "comments_checked_2026_12_03": 0,
+      "shares_checked_2026_12_03": 0
     }
   ],
   "queue": [
@@ -379,24 +383,29 @@
     {
       "id": "gaston_plainte_animation_20261202",
       "topic": "Gaston porte plainte pour usure — fiction animée",
-      "format": "vidéo verticale animée 31,96 s",
-      "source_media": "Gaston-V2-Validation.mp4",
-      "source_library_id": "libfile_8e225f1fac848191a7c73847c8d828af",
+      "format": "vidéo verticale animée 31,72 s — version de travail",
+      "source_media": "Gaston-Episode-01-Version-de-travail.mp4",
+      "source_library_id": "libfile_0b30d78a3ba88191bfedeeb8e5fc9af0",
       "hook": "Quand ton pneu décide de porter plainte…",
       "caption": "🎬 Fiction animée — Gaston, notre pneu mascotte, porte plainte pour usure. Derrière l’humour, un réflexe utile : faites contrôler l’état de vos pneus avant de rouler. Pour une demande de pneus ou un rendez-vous à Thaon-les-Vosges, contactez VOSGES PNEUS. #VosgesPneus #ThaonLesVosges #Pneus #Animation",
       "verified_facts": [
-        "fichier vidéo vertical 720 × 1280 présent dans la Library",
-        "durée mesurée : 31,96 secondes",
+        "fichier vidéo vertical H.264/AAC 720 × 1280 présent dans la Library",
+        "durée mesurée : 31,72 secondes",
         "contenu visuellement animé et fictif dans un commissariat",
+        "la mention « VERSION DE TRAVAIL - NE PAS PUBLIER » est visible dans l’image",
         "aucune intervention réelle, aucun stock, prix, promotion ou obligation légale affirmés"
       ],
-      "status": "brouillon prêt — ne pas publier sans validation éditoriale du ton et étiquetage IA/animation",
+      "status": "brouillon amélioré avec le média le plus récent — publication bloquée par le filigrane de travail et l’étiquetage IA à valider",
       "duplicate_check": "aucune vidéo publique connue ne reprend ce scénario; vérifier à nouveau avant toute diffusion",
       "platform_variants": {
-        "instagram": "Reel 31,96 s; même mention « Fiction animée »; appel à contacter l’atelier.",
-        "tiktok": "Vidéo 31,96 s; étiquette contenu généré/animé à appliquer; son commercial autorisé uniquement.",
-        "youtube": "Short 31,96 s; titre proposé : « Quand ton pneu porte plainte pour usure | VOSGES PNEUS »."
-      }
+        "instagram": "Reel 31,72 s; mention « Fiction animée » dès la première image; appel à contacter l’atelier.",
+        "tiktok": "Vidéo 31,72 s; étiquette contenu généré/animé à appliquer; son commercial autorisé uniquement.",
+        "youtube": "Short 31,72 s; titre proposé : « Quand ton pneu porte plainte pour usure | VOSGES PNEUS »."
+      },
+      "previous_source_media": "Gaston-V2-Validation.mp4",
+      "previous_source_library_id": "libfile_8e225f1fac848191a7c73847c8d828af",
+      "publication_gate": "Ne pas publier cette version. Exporter une version finale sans le filigrane « VERSION DE TRAVAIL - NE PAS PUBLIER », conserver la mention fiction animée et appliquer l’étiquetage IA requis.",
+      "last_improved_at": "2026-12-03"
     }
   ],
   "distribution_blocker": {
@@ -559,7 +568,7 @@
     }
   },
   "metricool_snapshot": {
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-03",
     "facebook_connection": "connectée à VosgesPneus 103147888661034",
     "scheduled_posts_through_2026_11_13": 6,
     "created_today": [],
@@ -591,13 +600,13 @@
       }
     ],
     "facebook_comparison": {
-      "period_1": "2026-10-12 au 2026-10-18",
-      "period_2": "2026-10-19 au 2026-10-25",
-      "followers_period_1": 14,
-      "followers_period_2": 14,
-      "page_views_period_1": 15,
-      "page_views_period_2": 22,
-      "note": "Visites disponibles en hausse de 7 (+46,7 %) sur périodes calendaires égales, avec plusieurs valeurs journalières absentes. Interactions et clics ne sont pas comparables de façon fiable."
+      "period_1": "2026-11-16 au 2026-11-22",
+      "period_2": "2026-11-23 au 2026-11-29",
+      "followers_end_period_1": 16,
+      "followers_end_period_2": 16,
+      "page_views_period_1": 9,
+      "page_views_period_2": 9,
+      "note": "Périodes calendaires égales : visites stables (9 contre 9) et 16 abonnés en fin de chaque semaine. Interactions et clics ne sont pas comparables : valeurs absentes la plupart des jours."
     },
     "tiktok": "4 abonnés; 6 vidéos publiques; 1 013 vues cumulées et 9 likes; aucun commentaire ni partage; 8 vues et 2 visites de profil du 19 au 31 octobre."
   },
