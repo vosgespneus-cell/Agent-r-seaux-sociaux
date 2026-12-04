@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "account": "@vosgespneus",
   "goals": [
     "demandes clients locales",
@@ -39,11 +39,15 @@
       "views_checked_2026_12_02": 203,
       "likes_checked_2026_12_02": 2,
       "comments_checked_2026_12_02": 0,
-      "note": "Vidéo verticale réelle de 35 s; métriques inchangées au 3 décembre; aucun contact, devis ou vente attribué.",
+      "note": "Vidéo verticale réelle de 35 s; 204 vues, 2 j’aime, 0 commentaire et 0 partage au 4 décembre; aucun contact, devis ou vente attribué.",
       "views_checked_2026_12_03": 203,
       "likes_checked_2026_12_03": 2,
       "comments_checked_2026_12_03": 0,
-      "shares_checked_2026_12_03": 0
+      "shares_checked_2026_12_03": 0,
+      "views_checked_2026_12_04": 204,
+      "likes_checked_2026_12_04": 2,
+      "comments_checked_2026_12_04": 0,
+      "shares_checked_2026_12_04": 0
     }
   ],
   "queue": [
@@ -121,26 +125,30 @@
     "son commercial autorisé pour contenu promotionnel"
   ],
   "performance_snapshot": {
-    "checked_at": "2026-11-11",
+    "checked_at": "2026-12-04",
     "source": "Metricool",
     "followers": 4,
-    "public_videos": 6,
-    "new_videos_since_2026_11_02": 0,
+    "public_videos": 7,
+    "new_videos_since_2026_11_02": 1,
     "comments_since_2026_11_02": 0,
     "shares_since_2026_11_02": 0,
-    "total_public_video_views": 1018,
-    "total_likes": 9,
+    "total_public_video_views": 1234,
+    "total_likes": 11,
     "top_topics": [
       {
-        "topic": "Crafter 2022 — moteur déposé",
-        "views": 285
+        "topic": "Crafter 2022 — moteur déposé court",
+        "views": 286
       },
       {
-        "topic": "Crafter 2022 — segmentation",
-        "views": 259
+        "topic": "Crafter 2022 — segmentation longue",
+        "views": 264
+      },
+      {
+        "topic": "Présentation locale multicanal",
+        "views": 204
       }
     ],
-    "note": "Aucune nouvelle vidéo, aucun commentaire, partage ni demande commerciale vérifiée. Les contenus réels d’atelier sur le Crafter 2022 restent les plus performants."
+    "note": "La vidéo locale publiée le 1er décembre atteint 204 vues et 2 j’aime, sans commentaire ni partage. Les contenus réels Crafter restent les plus vus. Aucun contact, devis ou vente attribué."
   },
   "ready_drafts": [
     {
@@ -555,23 +563,30 @@
   },
   "access_blockers": {
     "shopify": {
-      "checked_at": "2026-11-01",
-      "status": "réauthentification requise",
-      "impact": "Commandes, ventes, stocks et changements de catalogue non vérifiables automatiquement.",
-      "action": "Reconnecter l’application Shopify utilisée par ce contrôle sans modifier le parcours LWS–Shopify."
+      "checked_at": "2026-12-04",
+      "status": "connecté et lisible",
+      "impact": "Aucun blocage de lecture aujourd’hui.",
+      "action": "Continuer le contrôle sans modifier le paiement ni le parcours sécurisé."
     },
     "windsor_ai": {
-      "checked_at": "2026-11-01",
+      "checked_at": "2026-12-04",
       "status": "lectures réelles suspendues sur le forfait gratuit",
-      "impact": "Avis, GBP, GA4, Search Console et TikTok Windsor non vérifiables; les lignes zéro/factices ont été écartées.",
-      "action": "Conserver un seul des quatre comptes connectés dans Windsor.ai ou utiliser des connecteurs directs; aucune dépense engagée."
+      "impact": "Avis, GBP, GA4, Search Console et TikTok Windsor non vérifiables; 4 comptes sont connectés pour 1 inclus.",
+      "action": "Choisir un seul compte à conserver ou autoriser une solution dédiée; aucune dépense engagée."
     }
   },
   "metricool_snapshot": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-04",
     "facebook_connection": "connectée à VosgesPneus 103147888661034",
-    "scheduled_posts_through_2026_11_13": 6,
-    "created_today": [],
+    "created_today": [
+      {
+        "date": "2026-12-18T10:00:00+01:00",
+        "network": "facebook",
+        "id": 454241123,
+        "uuid": "-501816693957964237",
+        "status": "PENDING"
+      }
+    ],
     "failures_today": "aucun échec visible dans les publications accessibles; les alertes historiques ne sont pas exposées par l’outil des publications programmées",
     "facebook_recent_posts": [
       {
@@ -606,31 +621,39 @@
       "followers_end_period_2": 16,
       "page_views_period_1": 9,
       "page_views_period_2": 9,
-      "note": "Périodes calendaires égales : visites stables (9 contre 9) et 16 abonnés en fin de chaque semaine. Interactions et clics ne sont pas comparables : valeurs absentes la plupart des jours."
+      "note": "Périodes calendaires égales : visites stables (9 contre 9) et 16 abonnés en fin de chaque semaine. Interactions et clics non comparables : valeurs absentes la plupart des jours."
     },
-    "tiktok": "4 abonnés; 6 vidéos publiques; 1 013 vues cumulées et 9 likes; aucun commentaire ni partage; 8 vues et 2 visites de profil du 19 au 31 octobre."
+    "tiktok": "4 abonnés; 7 vidéos publiques; 1 234 vues cumulées et 11 j’aime; aucun commentaire ni partage. Vidéo locale du 1er décembre : 204 vues et 2 j’aime.",
+    "scheduled_posts_through": "2026-12-18"
   },
   "jotform_snapshot": {
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-04",
     "form_id": "262624835646061",
     "new_submissions": 0,
     "callbacks_due": 0
   },
   "public_catalog_review": {
-    "checked_at": "2026-11-01",
-    "public_videos": 6,
+    "checked_at": "2026-12-04",
+    "public_videos": 7,
     "highest_views": [
       {
         "video_id": "7690505922355023126",
         "topic": "Crafter 2022 — moteur déposé / segmentation",
-        "views": 285,
+        "views": 286,
         "comments": 0,
         "shares": 0
       },
       {
         "video_id": "7690500014744882454",
         "topic": "Crafter 2022 — intervention segmentation",
-        "views": 259,
+        "views": 264,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "video_id": "7714385346686962983",
+        "topic": "Présentation locale multicanal",
+        "views": 204,
         "comments": 0,
         "shares": 0
       }
@@ -643,7 +666,7 @@
       "action": "revue manuelle recommandée; aucune suppression automatique"
     },
     "editorial_conclusion": "Les deux vidéos Crafter réelles restent en tête (285 et 259 vues). Prioriser une nouvelle séquence réelle distincte d’intervention atelier; ne pas republier la vidéo moteur déjà publique.",
-    "total_views": 1013,
-    "total_likes": 9
+    "total_views": 1234,
+    "total_likes": 11
   }
 }
