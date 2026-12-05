@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "account": "@vosgespneus",
   "goals": [
     "demandes clients locales",
@@ -39,7 +39,7 @@
       "views_checked_2026_12_02": 203,
       "likes_checked_2026_12_02": 2,
       "comments_checked_2026_12_02": 0,
-      "note": "Vidéo verticale réelle de 35 s; 204 vues, 2 j’aime, 0 commentaire et 0 partage au 4 décembre; aucun contact, devis ou vente attribué.",
+      "note": "Vidéo verticale réelle de 35 s; 206 vues, 2 j’aime, 0 commentaire et 0 partage au 5 décembre; aucun contact, devis ou vente attribué.",
       "views_checked_2026_12_03": 203,
       "likes_checked_2026_12_03": 2,
       "comments_checked_2026_12_03": 0,
@@ -47,7 +47,11 @@
       "views_checked_2026_12_04": 204,
       "likes_checked_2026_12_04": 2,
       "comments_checked_2026_12_04": 0,
-      "shares_checked_2026_12_04": 0
+      "shares_checked_2026_12_04": 0,
+      "views_checked_2026_12_05": 206,
+      "likes_checked_2026_12_05": 2,
+      "comments_checked_2026_12_05": 0,
+      "shares_checked_2026_12_05": 0
     }
   ],
   "queue": [
@@ -563,30 +567,22 @@
   },
   "access_blockers": {
     "shopify": {
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-05",
       "status": "connecté et lisible",
       "impact": "Aucun blocage de lecture aujourd’hui.",
       "action": "Continuer le contrôle sans modifier le paiement ni le parcours sécurisé."
     },
     "windsor_ai": {
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-05",
       "status": "lectures réelles suspendues sur le forfait gratuit",
       "impact": "Avis, GBP, GA4, Search Console et TikTok Windsor non vérifiables; 4 comptes sont connectés pour 1 inclus.",
       "action": "Choisir un seul compte à conserver ou autoriser une solution dédiée; aucune dépense engagée."
     }
   },
   "metricool_snapshot": {
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-05",
     "facebook_connection": "connectée à VosgesPneus 103147888661034",
-    "created_today": [
-      {
-        "date": "2026-12-18T10:00:00+01:00",
-        "network": "facebook",
-        "id": 454241123,
-        "uuid": "-501816693957964237",
-        "status": "PENDING"
-      }
-    ],
+    "created_today": [],
     "failures_today": "aucun échec visible dans les publications accessibles; les alertes historiques ne sont pas exposées par l’outil des publications programmées",
     "facebook_recent_posts": [
       {
@@ -623,11 +619,11 @@
       "page_views_period_2": 9,
       "note": "Périodes calendaires égales : visites stables (9 contre 9) et 16 abonnés en fin de chaque semaine. Interactions et clics non comparables : valeurs absentes la plupart des jours."
     },
-    "tiktok": "4 abonnés; 7 vidéos publiques; 1 234 vues cumulées et 11 j’aime; aucun commentaire ni partage. Vidéo locale du 1er décembre : 204 vues et 2 j’aime.",
+    "tiktok": "4 abonnés; 7 vidéos publiques. Total historique vérifié le 4 décembre : 1 234 vues cumulées et 11 j’aime. Vidéo locale du 1er décembre : 206 vues et 2 j’aime au 5 décembre, sans commentaire ni partage.",
     "scheduled_posts_through": "2026-12-18"
   },
   "jotform_snapshot": {
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-05",
     "form_id": "262624835646061",
     "new_submissions": 0,
     "callbacks_due": 0
